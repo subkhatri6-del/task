@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .contanier{
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+
+        }
+        .card{
+            border:1px solid blue;
+            border-Radius: 20px;
+            height: 300px;
+            width: 200px;
+            text-align: center;
+        }
+        img{
+            height: 100px;
+            width: 100px;
+            border-radius: 20px;
+
+        }
+    </style>
+</head>
+<body>
+   <div class="container">
+    <div class="card">
+        <img src="BMW.jpg">
+        <h1>car</h1>
+        <p>PKR 300000$</p>
+    </div>
+   </div>
+   <script>
+    let products=[
+        {
+            proimg:"BMW.jpg",
+            protitle:"car",
+            proprice:"PKR 300000$"
+            
+        }
+    ]
+    let container=document.querySelector('.container')
+    let card=`
+    <div class="container">
+    <div class="card">
+     <img src="BMW.jpg">
+        <h1>car</h1>
+        <p>PKR 300000$</p>
+        </div>`
+
+        container.innerHTML += card
+
+
+
+
+
+   </script>
+</body>
+</html>
